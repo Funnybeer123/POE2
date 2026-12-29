@@ -3,18 +3,42 @@
 [StarCraft-Endgame-1.0.1a.filter](StarCraft-Endgame-1.0.1a.filter) builds on
 [NeverSink's](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2)
 1.0.1a Uber Strict filter. The extra visibility restrictions start at **area level 80**.
-Value tiers are a snapshot of the base filter. They do not track live prices.
+
+## 10 Exalted minimum for guaranteed visibility
+
+Every priced entry worth **at least 10 Exalted per item** in the December 29, 2026
+Conquerors of Wraeclast softcore snapshot is visible, even as a single drop.
+Cheaper drops that already showed, including both kinds of splinter, stay visible.
+These are fixed rules. They do not fetch market prices during play.
+
+The [poe.ninja data](https://poe.ninja/docs/api) covered 15 exchange categories
+and 9 listing categories at 19:03 UTC, using 372.8 Exalted per Divine.
+The matching rules were checked against 865 qualifying entries out of 1,540.
+The 33 previously hidden entries are covered by the following exceptions.
+
+| Item family | Added visibility |
+| --- | --- |
+| Materials | Gnawed Rib and Runic Alloy, including stacks of 1–4 |
+| Lesser essences | Abrasion, Opulence and Ruin |
+| Runes | Body, Charging, Iron, Lesser Body, Lesser Robust, Rebirth, Reach and the Hunt |
+| Uncut Skill Gems | Levels 1, 7 and 19 |
+| Uncut Spirit Gems | Levels 4, 7–9, 11 and 14–19 |
+| Unique bases | Ancient Visor, Flanged Mace, Hardwood Spear, Knight Armour and Pyrophyte Staff |
+
+Shared bases can reveal cheaper uniques too. For example, Knight Armour covers
+both Irongrasp and Perfidy. A market listing does not guarantee a sale or a drop.
+Random rolls and items without market quotes still use the underlying filter rules.
 
 ## What stays visible at 80+
 
 | Drop | Rule |
 | --- | --- |
-| Currency | Keep Exalted, Chaos, Divine and other S through C tiers. Show regular D-tier stacks of 5+ and the two D-tier crests at any size. |
+| Currency | Keep Exalted, Chaos, Divine and other S through C tiers. Show regular D-tier stacks of 5+ except for the two crests and the materials above, which show at any size. |
 | Gold and materials | Show gold at 2,000+, Verisium at 30+, and every Breach and Simulacrum splinter, including singles. |
 | Equipment | Keep selected tier 4 rares, tier 5 rares and magic gear, top item-level 82+ crafting bases, and special exceptions such as extra sockets and overquality. |
-| Gems | Show level 20+ uncut skill and spirit gems. Hide ordinary uncut supports. Keep lineage and special gem rules. |
+| Gems | Show level 20+ uncut skill and spirit gems and the levels above. Hide ordinary uncut supports. Keep lineage and special gem rules. |
 | Waystones | Keep T15 quietly, highlight T16+, and preserve enchanted or seven-mod corrupted T14 exceptions. |
-| Other | Keep the base unique tiers, special jewels, rare jewels, keys, quest items and unknown-item safeguards. Hide ordinary magic jewels and D-tier socketables, emotions and essences. |
+| Other | Keep the base unique tiers, special jewels, rare jewels, keys, quest items and unknown-item safeguards. Hide ordinary magic jewels and D-tier socketables, emotions and essences except as listed above. |
 
 ## Voice cues
 

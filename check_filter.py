@@ -92,8 +92,8 @@ for area in (79, 80, 83):
     for base, cls, attrs in [
         ("Gold", "Gold", dict(StackSize=1999)),
         ("Regal Orb", "Stackable Currency", dict(StackSize=4)),
-        ("Uncut Skill Gem", "Skill Gems", dict(GemLevel=19)),
-        ("Uncut Spirit Gem", "Skill Gems", dict(GemLevel=19)),
+        ("Uncut Skill Gem", "Skill Gems", dict(GemLevel=18)),
+        ("Uncut Spirit Gem", "Skill Gems", dict(GemLevel=13)),
         ("Uncut Support Gem", "Support Gems", dict(GemLevel=5)),
         ("Waystone", "Waystones", dict(WaystoneTier=14)),
         ("Sapphire", "Jewels", dict(Rarity="Magic")),
@@ -102,6 +102,28 @@ for area in (79, 80, 83):
     ]:
         check(base, "Hide" if area >= 80 else "Show", cls, AreaLevel=area, **attrs)
 
+# Conquerors of Wraeclast, 2026-12-29. Test both sides of the former stack cutoff.
+for area in (79, 80, 83):
+    for cls, bases in [
+        ("Stackable Currency", ["Gnawed Rib", "Runic Alloy", "Lesser Essence of Abrasion",
+                                "Lesser Essence of Opulence", "Lesser Essence of Ruin"]),
+        ("Augment", ["Body Rune", "Charging Rune", "Iron Rune", "Lesser Body Rune",
+                     "Lesser Robust Rune", "Rebirth Rune", "Rune of Reach", "Rune of the Hunt"]),
+    ]:
+        for base in bases:
+            for count in (1, 2, 4, 5, 20):
+                check(base, "Show", cls, "scv_02", AreaLevel=area, StackSize=count)
+    for kind, levels in [("Skill", [1, 7, 19]), ("Spirit", [4, 7, 8, 9, 11, 14, 15, 16, 17, 18, 19])]:
+        for level in levels:
+            check(f"Uncut {kind} Gem", "Show", "Skill Gems", "hightemplar_03" if area >= 80 else None,
+                  AreaLevel=area, GemLevel=level)
+    for base, cls in [("Ancient Visor", "Helmets"), ("Knight Armour", "Body Armours"),
+                      ("Hardwood Spear", "Spears"), ("Flanged Mace", "One Hand Maces"),
+                      ("Pyrophyte Staff", "Staves")]:
+        check(base, "Show", cls, "zealot_02", Rarity="Unique", AreaLevel=area)
+check("Knight Armour", "Hide", "Body Armours", Rarity="Normal")
+check("Acrid Wand", "Hide", "Wands", Rarity="Unique")
+check("Adept Rune", "Hide", "Augment")
 check("Gold", "Show", "Gold", StackSize=2000)
 check("Gold", "Show", "Gold", "scv_01", StackSize=5000)
 check("Regal Orb", "Show", StackSize=5)

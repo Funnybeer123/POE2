@@ -2,6 +2,8 @@
 # Modified from NeverSink's 5-UBER-STRICT 1.0.1a (MIT, see LICENSE).
 # https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2
 # Extra strict from area level 80. Keep SC101_*.mp3 beside this file.
+# 10 ex per item exceptions based on Conquerors of Wraeclast, 2026-12-29.
+# Each exception precedes the relevant Hide rule. No stack minimum applies.
 # The built-in alert on each voiced rule is a fallback for missing audio.
 # Mirror = Battlecruiser, Divine = Dark Templar, Exalted = Marine.
 
@@ -1672,6 +1674,18 @@ Show # %H6 $type->sockets->general $tier->c !currency_c
 	MinimapIcon 1 Yellow Circle
 	CustomAlertSoundOptional "SC101_marauder_01.mp3" 53
 
+Show # 10 ex per item | Runes
+	Class == "Augment"
+	BaseType == "Body Rune" "Charging Rune" "Iron Rune" "Lesser Body Rune" "Lesser Robust Rune" "Rebirth Rune" "Rune of Reach" "Rune of the Hunt"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 240 180 100 255
+	PlayAlertSound 2 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
+	CustomAlertSoundOptional "SC101_scv_02.mp3" 50
+
 Hide # Endgame | sockets->general d
 	AreaLevel >= 80
 	Class == "Augment"
@@ -1949,6 +1963,188 @@ Show # $type->gems->uncut $tier->skill20 !apex_stier
 	PlayEffect Red
 	MinimapIcon 0 Red Star
 	CustomAlertSoundOptional "SC101_archon_03.mp3" 140
+
+Show # 10 ex per item | Uncut Skill Gem level 1
+	AreaLevel >= 80
+	GemLevel 1
+	BaseType "Uncut Skill Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Skill Gem level 7
+	AreaLevel >= 80
+	GemLevel 7
+	BaseType "Uncut Skill Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Skill Gem level 19
+	AreaLevel >= 80
+	GemLevel 19
+	BaseType "Uncut Skill Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 4
+	AreaLevel >= 80
+	GemLevel 4
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 7
+	AreaLevel >= 80
+	GemLevel 7
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 8
+	AreaLevel >= 80
+	GemLevel 8
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 9
+	AreaLevel >= 80
+	GemLevel 9
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 11
+	AreaLevel >= 80
+	GemLevel 11
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 14
+	AreaLevel >= 80
+	GemLevel 14
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 15
+	AreaLevel >= 80
+	GemLevel 15
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 16
+	AreaLevel >= 80
+	GemLevel 16
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 17
+	AreaLevel >= 80
+	GemLevel 17
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 18
+	AreaLevel >= 80
+	GemLevel 18
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
+
+Show # 10 ex per item | Uncut Spirit Gem level 19
+	AreaLevel >= 80
+	GemLevel 19
+	BaseType "Uncut Spirit Gem"
+	SetFontSize 42
+	SetTextColor 20 240 240
+	SetBorderColor 20 240 240
+	SetBackgroundColor 6 0 60
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Triangle
+	CustomAlertSoundOptional "SC101_hightemplar_03.mp3" 95
 
 # Level19
 
@@ -2583,6 +2779,18 @@ Show # %H5 $type->currency $tier->d !currency_d
 	MinimapIcon 2 White Circle
 	CustomAlertSoundOptional "SC101_hightemplar_02.mp3" 95
 
+Show # 10 ex per item | Crafting materials
+	Class == "Incubators" "Stackable Currency"
+	BaseType == "Gnawed Rib" "Runic Alloy"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 240 180 100 255
+	PlayAlertSound 2 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
+	CustomAlertSoundOptional "SC101_scv_02.mp3" 50
+
 Hide # Endgame | currency d
 	AreaLevel >= 80
 	Class == "Incubators" "Stackable Currency"
@@ -2833,6 +3041,18 @@ Show # %H6 $type->currency->essence $tier->c !currency_c
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 	CustomAlertSoundOptional "SC101_marauder_01.mp3" 53
+
+Show # 10 ex per item | Essences
+	Class == "Stackable Currency"
+	BaseType == "Lesser Essence of Abrasion" "Lesser Essence of Opulence" "Lesser Essence of Ruin"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 240 180 100 255
+	PlayAlertSound 2 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Circle
+	CustomAlertSoundOptional "SC101_scv_02.mp3" 50
 
 Hide # Endgame | currency->essence d
 	AreaLevel >= 80
@@ -3208,6 +3428,18 @@ Show # %H5 $type->uniques $tier->t3 !uniques_b
 #------------------------------------
 #   [2906] Tier 4 uniques
 #------------------------------------
+
+Show # 10 ex per item | Shared unique bases
+	Rarity Unique
+	BaseType == "Ancient Visor" "Flanged Mace" "Hardwood Spear" "Knight Armour" "Pyrophyte Staff"
+	SetFontSize 42
+	SetTextColor 255 176 94 255
+	SetBorderColor 255 176 94 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 1 Orange Star
+	CustomAlertSoundOptional "SC101_zealot_02.mp3" 85
 
 Hide # %H4 $type->uniques $tier->hideable !uniques_c
 	Rarity Unique

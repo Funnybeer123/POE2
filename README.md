@@ -10,7 +10,7 @@ Value tiers are a snapshot of the base filter. They do not track live prices.
 | Drop | Rule |
 | --- | --- |
 | Currency | Keep Exalted, Chaos, Divine and other S through C tiers. Show regular D-tier stacks of 5+ and the two D-tier crests at any size. |
-| Gold and materials | Show gold at 2,000+, Verisium at 30+, Breach and Simulacrum splinters at 4+. |
+| Gold and materials | Show gold at 2,000+, Verisium at 30+, and every Breach and Simulacrum splinter, including singles. |
 | Equipment | Keep selected tier 4 rares, tier 5 rares and magic gear, top item-level 82+ crafting bases, and special exceptions such as extra sockets and overquality. |
 | Gems | Show level 20+ uncut skill and spirit gems. Hide ordinary uncut supports. Keep lineage and special gem rules. |
 | Waystones | Keep T15 quietly, highlight T16+, and preserve enchanted or seven-mod corrupted T14 exceptions. |

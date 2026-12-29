@@ -3264,12 +3264,7 @@ Show # %H6 $type->currency->splinter $tier->t3 !fragments_splinter3
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 75 225 255
 
-Hide # Endgame | currency->splinter t4
-	AreaLevel >= 80
-	Class == "Stackable Currency"
-	BaseType == "Breach Splinter" "Simulacrum Splinter"
-	StackSize < 4
-	DisableDropSound True
+# Keep both kinds of splinter visible down to a single drop in every area.
 
 Show # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4
 	StackSize >= 2

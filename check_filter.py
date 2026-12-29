@@ -92,7 +92,6 @@ for area in (79, 80, 83):
     for base, cls, attrs in [
         ("Gold", "Gold", dict(StackSize=1999)),
         ("Regal Orb", "Stackable Currency", dict(StackSize=4)),
-        ("Breach Splinter", "Stackable Currency", dict(StackSize=3)),
         ("Uncut Skill Gem", "Skill Gems", dict(GemLevel=19)),
         ("Uncut Spirit Gem", "Skill Gems", dict(GemLevel=19)),
         ("Uncut Support Gem", "Support Gems", dict(GemLevel=5)),
@@ -107,8 +106,10 @@ check("Gold", "Show", "Gold", StackSize=2000)
 check("Gold", "Show", "Gold", "scv_01", StackSize=5000)
 check("Regal Orb", "Show", StackSize=5)
 check("Medved's Crest of the Circle", "Show")
-check("Breach Splinter", "Show", StackSize=4)
-check("Simulacrum Splinter", "Hide")
+for area in (79, 80, 83):
+    for name in ("Breach Splinter", "Simulacrum Splinter"):
+        for count in (1, 2, 3, 4, 8, 15, 20):
+            check(name, "Show", AreaLevel=area, StackSize=count)
 check("Verisium", "Show", StackSize=30)
 check("Uncut Spirit Gem", "Show", "Skill Gems", "archon_03", GemLevel=20)
 check("Uncut Skill Gem", "Show", "Skill Gems", "archon_03", GemLevel=20)
